@@ -30,6 +30,7 @@ import { ITrackItem } from "@designcombo/types";
 import useLayoutStore from "./store/use-layout-store";
 import ControlItemHorizontal from "./control-item-horizontal";
 import { design } from "./mock";
+import { Chat } from "./menu-item/chat";
 
 const stateManager = new StateManager({
 	size: {
@@ -145,6 +146,7 @@ const Editor = ({ tempId, id }: { tempId?: string; id?: string }) => {
 			<div className="flex flex-1">
 				{isLargeScreen && (
 					<div className="bg-muted  flex flex-none border-r border-border/80 h-[calc(100vh-44px)]">
+						<Chat />
 						<MenuList />
 						<MenuItem />
 					</div>
